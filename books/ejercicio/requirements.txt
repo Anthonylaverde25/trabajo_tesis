@@ -1,0 +1,14 @@
+# Core data analysis and scientific libraries
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+
+# Machine Learning
+scikit-learn==1.9.0
+
+# Data Visualization
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# Interactive Environment
+ipykernel==7.2.0
